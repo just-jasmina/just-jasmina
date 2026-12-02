@@ -54,7 +54,7 @@
 
 <p align="center">
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=just-jasmina&theme=github_dark" alt="GitHub stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=just-jasmina&theme=github_dark" alt="Top languages" />
+  <img height="170" src="assets/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
