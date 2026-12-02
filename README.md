@@ -57,10 +57,6 @@
   <img height="170" src="assets/top-langs.svg" alt="Top languages" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=just-jasmina&theme=dark&hide_border=true&background=0D1117&ring=6C63FF&fire=00C9A7&currStreakLabel=6C63FF" alt="GitHub streak" />
-</p>
-
 ### 🐍 Contribution Snake
 
 <p align="center">
