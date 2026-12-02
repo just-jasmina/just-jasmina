@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9A7&height=180&section=header&text=Hi,%20I'm%20Shahobiddin%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9A7&height=180&section=header&text=Hi,%20I%27m%20Shahobiddin&fontSize=42&fontColor=ffffff&fontAlignY=38" alt="header" />
 </p>
 
 <p align="center">
@@ -53,12 +53,12 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=just-jasmina&show_icons=true&locale=en&hide_border=true&title_color=6C63FF&icon_color=00C9A7" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=just-jasmina&layout=compact&hide_border=true&title_color=6C63FF" alt="Top languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=just-jasmina&theme=github_dark" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=just-jasmina&theme=github_dark" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=just-jasmina&hide_border=true&ring=6C63FF&fire=00C9A7&currStreakLabel=6C63FF" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=just-jasmina&theme=dark&hide_border=true&background=0D1117&ring=6C63FF&fire=00C9A7&currStreakLabel=6C63FF" alt="GitHub streak" />
 </p>
 
 <p align="center">
