@@ -61,6 +61,16 @@
   <img src="https://streak-stats.demolab.com/?user=just-jasmina&theme=dark&hide_border=true&background=0D1117&ring=6C63FF&fire=00C9A7&currStreakLabel=6C63FF" alt="GitHub streak" />
 </p>
 
+### 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/just-jasmina/just-jasmina/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/just-jasmina/just-jasmina/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/just-jasmina/just-jasmina/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,100:6C63FF&height=100&section=footer" alt="footer" />
 </p>
